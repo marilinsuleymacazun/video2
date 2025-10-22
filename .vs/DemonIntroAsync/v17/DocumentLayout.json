@@ -1,0 +1,107 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Marilin\\Desktop\\DemonIntroAsync\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36CA3ECB-8BB7-4580-A6CE-E00E167FB6C7}|DemonIntroAsync\\DemonIntroAsync.csproj|c:\\users\\marilin\\desktop\\demonintroasync\\demonintroasync\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CA3ECB-8BB7-4580-A6CE-E00E167FB6C7}|DemonIntroAsync\\DemonIntroAsync.csproj|solutionrelative:demonintroasync\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CA3ECB-8BB7-4580-A6CE-E00E167FB6C7}|DemonIntroAsync\\DemonIntroAsync.csproj|c:\\users\\marilin\\desktop\\demonintroasync\\demonintroasync\\imagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CA3ECB-8BB7-4580-A6CE-E00E167FB6C7}|DemonIntroAsync\\DemonIntroAsync.csproj|solutionrelative:demonintroasync\\imagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CA3ECB-8BB7-4580-A6CE-E00E167FB6C7}|DemonIntroAsync\\DemonIntroAsync.csproj|C:\\Users\\Marilin\\Desktop\\DemonIntroAsync\\demonintroasync\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{36CA3ECB-8BB7-4580-A6CE-E00E167FB6C7}|DemonIntroAsync\\DemonIntroAsync.csproj|solutionrelative:demonintroasync\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CA3ECB-8BB7-4580-A6CE-E00E167FB6C7}|DemonIntroAsync\\DemonIntroAsync.csproj|c:\\users\\marilin\\desktop\\demonintroasync\\demonintroasync\\demonintroasync.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{36CA3ECB-8BB7-4580-A6CE-E00E167FB6C7}|DemonIntroAsync\\DemonIntroAsync.csproj|solutionrelative:demonintroasync\\demonintroasync.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{936b24b7-e640-3186-98a7-24307bb298e0}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Imagen.cs",
+              "DocumentMoniker": "C:\\Users\\Marilin\\Desktop\\DemonIntroAsync\\DemonIntroAsync\\Imagen.cs",
+              "RelativeDocumentMoniker": "DemonIntroAsync\\Imagen.cs",
+              "ToolTip": "C:\\Users\\Marilin\\Desktop\\DemonIntroAsync\\DemonIntroAsync\\Imagen.cs",
+              "RelativeToolTip": "DemonIntroAsync\\Imagen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T05:18:36.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DemonIntroAsync",
+              "DocumentMoniker": "C:\\Users\\Marilin\\Desktop\\DemonIntroAsync\\DemonIntroAsync\\DemonIntroAsync.csproj",
+              "RelativeDocumentMoniker": "DemonIntroAsync\\DemonIntroAsync.csproj",
+              "ToolTip": "C:\\Users\\Marilin\\Desktop\\DemonIntroAsync\\DemonIntroAsync\\DemonIntroAsync.csproj",
+              "RelativeToolTip": "DemonIntroAsync\\DemonIntroAsync.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-21T05:09:32.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Marilin\\Desktop\\DemonIntroAsync\\DemonIntroAsync\\Form1.cs",
+              "RelativeDocumentMoniker": "DemonIntroAsync\\Form1.cs",
+              "ToolTip": "C:\\Users\\Marilin\\Desktop\\DemonIntroAsync\\DemonIntroAsync\\Form1.cs",
+              "RelativeToolTip": "DemonIntroAsync\\Form1.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAwCsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T04:48:49.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Marilin\\Desktop\\DemonIntroAsync\\DemonIntroAsync\\Form1.cs",
+              "RelativeDocumentMoniker": "DemonIntroAsync\\Form1.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\PRACTICA 12\\DemonIntroAsync\\DemonIntroAsync\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\Admin\\Desktop\\PRACTICA 12\\DemonIntroAsync\\DemonIntroAsync\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T04:42:39.883Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
